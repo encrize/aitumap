@@ -6,61 +6,63 @@
       short: 'MON',
       name: 'Monday',
       lessons: [
-        ['08:00', '08:50', 'Foreign Language 1 (B1)', 'Practice', 'C1.1.225P'],
-        ['09:00', '09:50', 'Foreign Language 1 (B1)', 'Practice', 'C1.1.225P'],
-        ['10:00', '10:50', 'Discrete Mathematics', 'Lecture', 'C1.3.264L'],
-        ['11:00', '11:50', 'Discrete Mathematics', 'Lecture', 'C1.3.264L'],
-        ['12:00', '12:50', 'Introduction to Programming', 'Practice', 'C1.3.323K'],
-        ['13:05', '13:55', 'Introduction to Programming', 'Practice', 'C1.3.323K']
+        ['08:00', '08:50', 'Foreign Language 2 (B2)', 'Practice', 'C1.3.232P'],
+        ['09:00', '09:50', 'Foreign Language 2 (B2)', 'Practice', 'C1.3.232P'],
+        ['18:00', '18:50', 'Algorithms and Data Structures', 'Lecture', 'Online'],
+        ['19:00', '19:50', 'Algorithms and Data Structures', 'Lecture', 'Online']
       ]
     },
     2: {
       short: 'TUE',
       name: 'Tuesday',
       lessons: [
-        ['10:00', '10:50', 'Information and Communication Technologies', 'Practice', 'C1.1.357K'],
-        ['11:00', '11:50', 'Information and Communication Technologies', 'Practice', 'C1.1.357K'],
-        ['12:00', '12:50', 'Introduction to Programming', 'Practice', 'C1.3.323K'],
-        ['16:00', '16:50', 'Introduction to Programming', 'Lecture', 'Online'],
-        ['17:00', '17:50', 'Introduction to Programming', 'Lecture', 'Online']
+        ['08:00', '08:50', 'Calculus 1', 'Lecture', 'C1.3.366L'],
+        ['09:00', '09:50', 'Calculus 1', 'Lecture', 'C1.3.366L'],
+        ['18:00', '18:50', 'Introduction to Cybersecurity', 'Lecture', 'Online'],
+        ['19:00', '19:50', 'Introduction to Cybersecurity', 'Lecture', 'Online']
       ]
     },
     3: {
       short: 'WED',
       name: 'Wednesday',
       lessons: [
-        ['10:00', '10:50', 'Psychology', 'Lecture', 'C1.3.370L'],
-        ['11:00', '11:50', 'Sociology', 'Lecture', 'C1.3.370L'],
-        ['12:00', '12:50', 'Discrete Mathematics', 'Practice', 'C1.2.226P'],
-        ['13:05', '13:55', 'Discrete Mathematics', 'Practice', 'C1.2.226P'],
-        ['18:00', '18:50', 'Information and Communication Technologies', 'Lecture', 'Online'],
-        ['19:00', '19:50', 'Information and Communication Technologies', 'Lecture', 'Online']
+        ['08:00', '08:50', 'Introduction to Cybersecurity', 'Practice', 'C1.1.242K'],
+        ['11:00', '11:50', 'Calculus 1', 'Lecture', 'C1.3.365L'],
+        ['12:00', '12:50', 'Calculus 1', 'Practice', 'C1.3.362'],
+        ['13:05', '13:55', 'Calculus 1', 'Practice', 'C1.3.362']
       ]
     },
     4: {
       short: 'THU',
       name: 'Thursday',
-      lessons: []
+      lessons: [
+        ['08:00', '08:50', 'History of Kazakhstan (State Exam)', 'Lecture', 'C1.2.237L'],
+        ['09:00', '09:50', 'History of Kazakhstan (State Exam)', 'Lecture', 'C1.2.237L'],
+        ['10:00', '10:50', 'History of Kazakhstan (State Exam)', 'Practice', 'C1.2.249L'],
+        ['11:00', '11:50', 'History of Kazakhstan (State Exam)', 'Practice', 'C1.2.249L'],
+        ['12:00', '12:50', 'Algorithms and Data Structures', 'Practice', 'C1.2.252K'],
+        ['13:05', '13:55', 'Algorithms and Data Structures', 'Practice', 'C1.2.252K'],
+        ['14:00', '14:50', 'Physical Education', 'Practice', '-'],
+        ['15:00', '15:50', 'Physical Education', 'Practice', '-']
+      ]
     },
     5: {
       short: 'FRI',
       name: 'Friday',
       lessons: [
-        ['08:00', '08:50', 'Discrete Mathematics', 'Lecture', 'C1.1.328L'],
-        ['10:00', '10:50', 'Sociology', 'Practice', 'C1.3.244'],
-        ['19:00', '19:50', 'Information and Communication Technologies', 'Lecture', 'Online']
+        ['09:00', '09:50', 'Foreign Language 2 (B2)', 'Practice', 'C1.3.232P'],
+        ['11:00', '11:50', 'Algorithms and Data Structures', 'Practice', 'C1.2.252K'],
+        ['19:00', '19:50', 'History of Kazakhstan (State Exam)', 'Practice', 'Online']
       ]
     },
     6: {
       short: 'SAT',
       name: 'Saturday',
       lessons: [
-        ['08:00', '08:50', 'Foreign Language 1 (B1)', 'Practice', 'C1.1.225P'],
-        ['09:00', '09:50', 'Psychology', 'Practice', 'C1.3.232P'],
-        ['14:00', '14:50', 'Physical Education', 'Practice', '-'],
-        ['15:00', '15:50', 'Physical Education', 'Practice', '-'],
-        ['18:00', '18:50', 'Foreign Language 1 (B1)', 'Practice', 'Online'],
-        ['19:00', '19:50', 'Foreign Language 1 (B1)', 'Practice', 'Online']
+        ['08:00', '08:50', 'Introduction to Cybersecurity', 'Practice', 'C1.1.242K'],
+        ['09:00', '09:50', 'Introduction to Cybersecurity', 'Practice', 'C1.1.242K'],
+        ['18:00', '18:50', 'Foreign Language 2 (B2)', 'Practice', 'Online'],
+        ['19:00', '19:50', 'Foreign Language 2 (B2)', 'Practice', 'Online']
       ]
     }
   };
